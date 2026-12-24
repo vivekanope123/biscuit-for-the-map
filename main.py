@@ -14,7 +14,7 @@ import os
 DRAFTS = [
     (
         "Sorry I'm late, boss: the toddler next door hid both "
-        "my shoes, then charged me a biscuit for the map.",
+        "my shoes, then charged me one biscuit for the map.",
         5, 5, 5, 5, 5,
     ),
     (
@@ -54,6 +54,7 @@ def chosen_line():
     line = ranked[0][0]
     assert 1 <= len(line) <= 140, len(line)
     assert "\n" not in line
+    assert line.startswith("Sorry I'm late"), line
     return line
 
 
